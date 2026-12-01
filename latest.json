@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.13",
-    "notes":  "Sign-in and video links now open in your default browser instead of Windows Explorer.",
-    "pub_date":  "2026-11-23T17:42:27Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS1dQWWNwWkc3cUxoWEQ3Rk9TVisxbWsrU0VQU1o3eW82YmlmS2NZMVAvenUwemExbHlyUlFoVmlGdVE1UXFub0lSMUcxTEFtakQ5THhFSGF6Y0JWU1VVVC9yYnBRZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDU1NzI5CWZpbGU6dkNsaXBfMC4xLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTMKOFJERkJVRFgrWXpNM0tqeHp5b2c4Q2dOWmhRdnVHN05ZaUhPNHpxTVl2WW9aT3Nlc0ExUlQxL1FTbXlkUXNXRjJFR1U1Tk1Ud1lTVW16OCsrLzJkQnc9PQo=",
-                                             "url":  "https://api.github.com/repos/vv1sion/vClip/releases/assets/783926647"
-                                         }
-                  }
+  "version": "0.1.14",
+  "notes": "Buffers up to 60 minutes with a warning for long clips, and full session recording via the Record button, a record key or the tray menu. Quiet clip audio is now leveled when saving.",
+  "pub_date": "2026-12-01T17:41:05Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS1dQWWNwWkc3cU5aVEN3ZWdha21taXE2b1QrL0EvZ2JDcm50K0dvWEgvYUpWZXBicmROOHplemt6QUQwTFJCQ2NMdFdMeHBOKzBwVHNZTDk5OXhFUUZ0M0JyVzB5NkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2ODQ2CWZpbGU6dkNsaXBfMC4xLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTQKZHFrdmZENWdKaWt3bVBGSDRVYWlPWERrNjZBS0phaVZsVExCNzZCSFZoVlduaXRrZDdINkV0TTJubDNMVEVackRqcjhSVElBMkRVdCtLekRsV01SQkE9PQo=",
+      "url": "https://api.github.com/repos/vv1sion/vClip/releases/assets/818515792"
+    }
+  }
 }
