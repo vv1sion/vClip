@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "notes": "Buffers up to 60 minutes with a warning for long clips, and full session recording via the Record button, a record key or the tray menu. Quiet clip audio is now leveled when saving.",
-  "pub_date": "2026-12-01T17:41:05Z",
+  "version": "0.1.15",
+  "notes": "Fixes the in-game notice showing a cut-off copy of the main window instead of the notice.",
+  "pub_date": "2026-12-02T16:35:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS1dQWWNwWkc3cU5aVEN3ZWdha21taXE2b1QrL0EvZ2JDcm50K0dvWEgvYUpWZXBicmROOHplemt6QUQwTFJCQ2NMdFdMeHBOKzBwVHNZTDk5OXhFUUZ0M0JyVzB5NkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2ODQ2CWZpbGU6dkNsaXBfMC4xLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTQKZHFrdmZENWdKaWt3bVBGSDRVYWlPWERrNjZBS0phaVZsVExCNzZCSFZoVlduaXRrZDdINkV0TTJubDNMVEVackRqcjhSVElBMkRVdCtLekRsV01SQkE9PQo=",
-      "url": "https://api.github.com/repos/vv1sion/vClip/releases/assets/818515792"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS1dQWWNwWkc3cUVzaGJJaE1Vd0ZSRURwcGdKeG1JT3VDUWw3STVwZlFPZ29kWUlseEVxcDBFVTFES0NUckgxeFVTLzMzSWhVU2d2K0c5STIxSDZVYlVYR2pYMUlDbmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5MzIxCWZpbGU6dkNsaXBfMC4xLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTUKNHFqUUpHQUdtako3RmZwU05Wdm9NVjFyS1MzVjlXaVM5bzFiaFFSN3NHanhHM3poazVPRmhKcENETXRMUEtzQXBnbHpSQU1iSWs4NnB2QkpXcmdkRFE9PQo=",
+      "url": "https://api.github.com/repos/vv1sion/vClip/releases/assets/823121868"
     }
   }
 }
